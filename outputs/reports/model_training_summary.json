@@ -1,0 +1,82 @@
+{
+  "input_feature_csv": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\features\\album_cover_features.csv",
+  "rows": 10000,
+  "feature_columns": [
+    "width",
+    "height",
+    "aspect_ratio",
+    "mean_r",
+    "mean_g",
+    "mean_b",
+    "std_r",
+    "std_g",
+    "std_b",
+    "mean_h",
+    "mean_s",
+    "mean_v",
+    "std_h",
+    "std_s",
+    "std_v",
+    "brightness_mean",
+    "brightness_std",
+    "contrast",
+    "colorfulness",
+    "dark_ratio",
+    "bright_ratio",
+    "dominant_r",
+    "dominant_g",
+    "dominant_b",
+    "edge_density"
+  ],
+  "train_rows": 8000,
+  "test_rows": 2000,
+  "test_size": 0.2,
+  "random_state": 42,
+  "target_names": [
+    "Blues",
+    "Classical",
+    "Country",
+    "DeathMetal",
+    "DoomMetal",
+    "DrumNBass",
+    "Electronic",
+    "Folk",
+    "Grime",
+    "HeavyMetal",
+    "HipHop",
+    "Jazz",
+    "LoFi",
+    "Pop",
+    "PsychedelicRock",
+    "Punk",
+    "Reggae",
+    "Rock",
+    "Soul",
+    "Techno"
+  ],
+  "metrics": {
+    "logistic_regression": {
+      "accuracy": 0.113,
+      "macro_f1": 0.09512678137796153,
+      "weighted_f1": 0.09512678137796152
+    },
+    "random_forest": {
+      "accuracy": 0.099,
+      "macro_f1": 0.09642989934033586,
+      "weighted_f1": 0.09642989934033588
+    }
+  },
+  "outputs": {
+    "logistic_regression": {
+      "classification_report_txt": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\reports\\logistic_regression_classification_report.txt",
+      "classification_report_json": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\reports\\logistic_regression_classification_report.json",
+      "confusion_matrix": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\logistic_regression_confusion_matrix.png"
+    },
+    "random_forest": {
+      "classification_report_txt": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\reports\\random_forest_classification_report.txt",
+      "classification_report_json": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\reports\\random_forest_classification_report.json",
+      "confusion_matrix": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\random_forest_confusion_matrix.png",
+      "feature_importance": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\random_forest_feature_importance.png"
+    }
+  }
+}

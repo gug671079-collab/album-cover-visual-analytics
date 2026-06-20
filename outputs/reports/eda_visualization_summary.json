@@ -1,0 +1,22 @@
+{
+  "input_feature_csv": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\features\\album_cover_features.csv",
+  "rows": 10000,
+  "genres": 20,
+  "figure_outputs": {
+    "brightness_distribution_by_genre.png": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\brightness_distribution_by_genre.png",
+    "brightness_mean_by_genre.png": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\brightness_mean_by_genre.png",
+    "saturation_distribution_by_genre.png": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\saturation_distribution_by_genre.png",
+    "saturation_mean_by_genre.png": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\saturation_mean_by_genre.png",
+    "contrast_distribution_by_genre.png": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\contrast_distribution_by_genre.png",
+    "contrast_mean_by_genre.png": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\contrast_mean_by_genre.png",
+    "colorfulness_distribution_by_genre.png": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\colorfulness_distribution_by_genre.png",
+    "colorfulness_mean_by_genre.png": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\colorfulness_mean_by_genre.png",
+    "edge_density_distribution_by_genre.png": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\edge_density_distribution_by_genre.png",
+    "edge_density_mean_by_genre.png": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\edge_density_mean_by_genre.png",
+    "feature_correlation_heatmap.png": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\feature_correlation_heatmap.png"
+  },
+  "table_outputs": {
+    "genre_summary": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\reports\\eda_feature_summary_by_genre.csv",
+    "overall_summary": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\reports\\eda_feature_summary_overall.csv"
+  }
+}

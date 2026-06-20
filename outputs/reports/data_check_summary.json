@@ -1,0 +1,213 @@
+{
+  "data_file": "train-00000-of-00001-f37f5042abc5be8d.parquet",
+  "num_rows": 20000,
+  "num_row_groups": 200,
+  "columns": [
+    "image",
+    "label"
+  ],
+  "label_names": [
+    "Blues",
+    "Classical",
+    "Country",
+    "DeathMetal",
+    "DoomMetal",
+    "DrumNBass",
+    "Electronic",
+    "Folk",
+    "Grime",
+    "HeavyMetal",
+    "HipHop",
+    "Jazz",
+    "LoFi",
+    "Pop",
+    "PsychedelicRock",
+    "Punk",
+    "Reggae",
+    "Rock",
+    "Soul",
+    "Techno"
+  ],
+  "label_counts": {
+    "Blues": 1000,
+    "Classical": 1000,
+    "Country": 1000,
+    "DeathMetal": 1000,
+    "DoomMetal": 1000,
+    "DrumNBass": 1000,
+    "Electronic": 1000,
+    "Folk": 1000,
+    "Grime": 1000,
+    "HeavyMetal": 1000,
+    "HipHop": 1000,
+    "Jazz": 1000,
+    "LoFi": 1000,
+    "Pop": 1000,
+    "PsychedelicRock": 1000,
+    "Punk": 1000,
+    "Reggae": 1000,
+    "Rock": 1000,
+    "Soul": 1000,
+    "Techno": 1000
+  },
+  "outputs": {
+    "label_distribution_csv": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\reports\\label_distribution.csv",
+    "label_distribution_figure": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\label_distribution.png",
+    "sample_grid_figure": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\album_cover_samples.png"
+  },
+  "checked_images": 20000,
+  "bad_image_count": 0,
+  "bad_images_first_20": [],
+  "image_mode_counts": {
+    "RGB": 20000
+  },
+  "common_sizes_top_20": [
+    {
+      "width": 300,
+      "height": 300,
+      "count": 20000
+    }
+  ],
+  "common_sizes_by_genre_top_5": {
+    "Blues": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "Classical": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "Country": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "DeathMetal": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "DoomMetal": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "DrumNBass": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "Electronic": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "Folk": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "Grime": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "HeavyMetal": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "HipHop": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "Jazz": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "LoFi": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "Pop": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "PsychedelicRock": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "Punk": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "Reggae": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "Rock": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "Soul": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ],
+    "Techno": [
+      {
+        "width": 300,
+        "height": 300,
+        "count": 1000
+      }
+    ]
+  }
+}

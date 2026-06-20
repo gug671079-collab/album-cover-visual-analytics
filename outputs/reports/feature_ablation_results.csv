@@ -1,0 +1,9 @@
+﻿feature_group,feature_count,model,accuracy,macro_f1
+颜色统计,16,Logistic Regression,0.0975,0.08253133970335225
+颜色统计,16,Random Forest,0.0835,0.08161812205677153
+亮度与明暗,5,Logistic Regression,0.0845,0.05117402438552239
+亮度与明暗,5,Random Forest,0.0715,0.07100389109842387
+边缘复杂度,1,Logistic Regression,0.0705,0.034008835256586115
+边缘复杂度,1,Random Forest,0.0555,0.055999030681007436
+全部特征,25,Logistic Regression,0.113,0.09512678137796153
+全部特征,25,Random Forest,0.099,0.09642989934033586

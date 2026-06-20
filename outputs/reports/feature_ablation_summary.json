@@ -1,0 +1,125 @@
+{
+  "sample_count": 10000,
+  "train_count": 8000,
+  "test_count": 2000,
+  "random_state": 42,
+  "feature_groups": {
+    "颜色统计": [
+      "mean_r",
+      "mean_g",
+      "mean_b",
+      "std_r",
+      "std_g",
+      "std_b",
+      "mean_h",
+      "mean_s",
+      "mean_v",
+      "std_h",
+      "std_s",
+      "std_v",
+      "dominant_r",
+      "dominant_g",
+      "dominant_b",
+      "colorfulness"
+    ],
+    "亮度与明暗": [
+      "brightness_mean",
+      "brightness_std",
+      "contrast",
+      "dark_ratio",
+      "bright_ratio"
+    ],
+    "边缘复杂度": [
+      "edge_density"
+    ],
+    "全部特征": [
+      "width",
+      "height",
+      "aspect_ratio",
+      "mean_r",
+      "mean_g",
+      "mean_b",
+      "std_r",
+      "std_g",
+      "std_b",
+      "mean_h",
+      "mean_s",
+      "mean_v",
+      "std_h",
+      "std_s",
+      "std_v",
+      "brightness_mean",
+      "brightness_std",
+      "contrast",
+      "colorfulness",
+      "dark_ratio",
+      "bright_ratio",
+      "dominant_r",
+      "dominant_g",
+      "dominant_b",
+      "edge_density"
+    ]
+  },
+  "results": [
+    {
+      "feature_group": "颜色统计",
+      "feature_count": 16,
+      "model": "Logistic Regression",
+      "accuracy": 0.0975,
+      "macro_f1": 0.08253133970335225
+    },
+    {
+      "feature_group": "颜色统计",
+      "feature_count": 16,
+      "model": "Random Forest",
+      "accuracy": 0.0835,
+      "macro_f1": 0.08161812205677153
+    },
+    {
+      "feature_group": "亮度与明暗",
+      "feature_count": 5,
+      "model": "Logistic Regression",
+      "accuracy": 0.0845,
+      "macro_f1": 0.05117402438552239
+    },
+    {
+      "feature_group": "亮度与明暗",
+      "feature_count": 5,
+      "model": "Random Forest",
+      "accuracy": 0.0715,
+      "macro_f1": 0.07100389109842387
+    },
+    {
+      "feature_group": "边缘复杂度",
+      "feature_count": 1,
+      "model": "Logistic Regression",
+      "accuracy": 0.0705,
+      "macro_f1": 0.034008835256586115
+    },
+    {
+      "feature_group": "边缘复杂度",
+      "feature_count": 1,
+      "model": "Random Forest",
+      "accuracy": 0.0555,
+      "macro_f1": 0.055999030681007436
+    },
+    {
+      "feature_group": "全部特征",
+      "feature_count": 25,
+      "model": "Logistic Regression",
+      "accuracy": 0.113,
+      "macro_f1": 0.09512678137796153
+    },
+    {
+      "feature_group": "全部特征",
+      "feature_count": 25,
+      "model": "Random Forest",
+      "accuracy": 0.099,
+      "macro_f1": 0.09642989934033586
+    }
+  ],
+  "outputs": {
+    "csv": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\reports\\feature_ablation_results.csv",
+    "comparison_figure": "C:\\Users\\abd\\Desktop\\bigda\\outputs\\figures\\feature_ablation_comparison.png"
+  }
+}

@@ -1,0 +1,26 @@
+                 precision    recall  f1-score   support
+
+          Blues       0.00      0.00      0.00       100
+      Classical       0.11      0.08      0.09       100
+        Country       0.12      0.15      0.14       100
+     DeathMetal       0.15      0.35      0.21       100
+      DoomMetal       0.13      0.21      0.16       100
+      DrumNBass       0.20      0.07      0.10       100
+     Electronic       0.10      0.06      0.07       100
+           Folk       0.08      0.09      0.09       100
+          Grime       0.15      0.34      0.21       100
+     HeavyMetal       0.12      0.18      0.15       100
+         HipHop       0.03      0.01      0.02       100
+           Jazz       0.10      0.04      0.06       100
+           LoFi       0.08      0.08      0.08       100
+            Pop       0.12      0.14      0.13       100
+PsychedelicRock       0.07      0.04      0.05       100
+           Punk       0.11      0.21      0.15       100
+         Reggae       0.11      0.13      0.12       100
+           Rock       0.00      0.00      0.00       100
+           Soul       0.05      0.05      0.05       100
+         Techno       0.04      0.03      0.03       100
+
+       accuracy                           0.11      2000
+      macro avg       0.09      0.11      0.10      2000
+   weighted avg       0.09      0.11      0.10      2000
